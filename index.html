@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Benim Kişisel Sitem</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div id="loader">
+    <div class="spinner"></div>
+  </div>
+
+  <!-- Menü -->
+  <header class="header">
+    <div class="logo">🌍 BatWorld</div>
+    <nav class="nav" id="navMenu">
+      <a href="#hakkimda">Hakkımda</a>
+      <a href="#ilgi">İlgi Alanlarım</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <div class="theme-toggle" onclick="toggleTheme()">🌓</div>
+  </header>
+
+  <!-- Hero Video Bölümü -->
+  <section class="hero">
+    <video autoplay muted loop class="hero-video">
+      <source src="background.mp4" type="video/mp4">
+      Tarayıcınız video desteklemiyor.
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="hero-text">
+      <h1>Hoş Geldiniz!</h1>
+      <p>BatWorld kişisel web siteme göz atın.</p>
+    </div>
+  </section>
+
+  <!-- İçerik -->
+  <main class="content">
+    <section id="hakkimda" class="fade-in">
+      <h2>Hakkımda</h2>
+      <p>Benim kişisel siteme hoş geldiniz! Buraya kendinizi tanıtabilirsiniz.</p>
+    </section>
+
+    <section id="ilgi" class="fade-in">
+      <h2>İlgi Alanlarım</h2>
+      <ul>
+        <li>Kodlama</li>
+        <li>Oyun</li>
+        <li>Müzik</li>
+      </ul>
+    </section>
+
+    <section class="cards fade-in">
+      <h2>Projelerim</h2>
+      <div class="card-container">
+        <div class="card">
+          <h3>Web Sitesi Projesi</h3>
+          <p>HTML, CSS ve JS kullanarak geliştirdiğim kişisel web sitesi.</p>
+        </div>
+        <div class="card">
+          <h3>Oyun Projesi</h3>
+          <p>Unity ile yaptığım küçük bir korku oyunu deneyimi.</p>
+        </div>
+        <div class="card">
+          <h3>Müzik Projesi</h3>
+          <p>BandLab ile hazırladığım pop-trap müzik projeleri.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="iletisim" class="fade-in">
+      <h2>İletişim</h2>
+      <form class="contact-form">
+        <input type="text" placeholder="Adınız" required>
+        <input type="email" placeholder="E-posta" required>
+        <textarea placeholder="Mesajınız" required></textarea>
+        <button type="submit">Gönder</button>
+      </form>
+    </section>
+
+    <section class="counter fade-in">
+      <h3>Ziyaretçi Sayısı: <span id="visitCount">0</span></h3>
+    </section>
+  </main>
+
+  <!-- Scroll to Top Butonu -->
+  <button id="scrollTopBtn" title="Başa dön">↑</button>
+
+  <!-- Sosyal Medya -->
+  <div class="social-icons fade-in">
+    <a href="https://www.instagram.com/" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+    <a href="https://www.youtube.com/" target="_blank" class="social-icon"><i class="fab fa-youtube"></i></a>
+    <a href="https://www.tiktok.com/" target="_blank" class="social-icon"><i class="fab fa-tiktok"></i></a>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 - BatWorld | Tüm Hakları Saklıdır.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
